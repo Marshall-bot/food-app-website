@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Foodie - Fast Food Delivery</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid #eee;
+}
+
+nav h1 {
+  color: #ff4d4d;
+}
+
+nav button {
+  background: #ff4d4d;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.hero button {
+  padding: 12px 20px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  margin: 5px;
+}
+
+/* FOOD GRID */
+.food-section {
+  padding: 30px 20px;
+}
+
+.food-section h3 {
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* HOW IT WORKS */
+.steps {
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.steps div {
+  margin-bottom: 20px;
+}
+
+/* CTA */
+.cta {
+  background: #ff4d4d;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.cta button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  background: #fff;
+  color: #ff4d4d;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Foodie</h1>
+  <button>Download App</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Order Your Favorite Food in Minutes</h2>
+  <p>Fast delivery. Hot meals. Anywhere in your city.</p>
+  <button>Order Now</button>
+  <button>Get App</button>
+</section>
+
+<!-- POPULAR FOOD -->
+<section class="food-section">
+  <h3>🔥 Trending Now</h3>
+  <div class="grid">
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?pizza">
+      <p>Pizza - Ksh 800</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?burger">
+      <p>Burger - Ksh 500</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?fries">
+      <p>Fries - Ksh 300</p>
+    </div>
+    <div class="card">
+      <img src="https://source.unsplash.com/400x300/?african-food">
+      <p>Local Dish - Ksh 400</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="steps">
+  <h3>⚡ How It Works</h3>
+  <div>1. Choose your meal</div>
+  <div>2. Place your order</div>
+  <div>3. Fast delivery</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h3>Get 20% Off Your First Order 🎉</h3>
+  <p>Download the app now and enjoy!</p>
+  <button>Download App</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Foodie. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
